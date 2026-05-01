@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Abhinav-143x?tab=repositories">Projects</a> ·
+  <a href="https://github.com/Abhinav-143x?tab=repositories">Projects</a> |
   <a href="https://abhinav-143x.github.io/Portfolio">Portfolio</a>
 </p>
 
